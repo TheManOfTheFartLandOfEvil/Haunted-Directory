@@ -1,6 +1,17 @@
 # Haunted-Directory
 Haunted Directory is a Evil Within Mod Menu with features like bringing the removed survival knife back and spawning enemies  and some bosses and joseph anywhere ingame.
 
+### Mod is AI Generated with GPT ASTRA
+
+## Install Instructions
+
+Just add the "dinput8.dll" file in your evil within game folder. 
+
+You can find the dinput in the install folder.
+
+The source folder contains all the other files regarding the mod that the ai generated.
+
+## Warnings
 WARNING (Some mod elements in this mod for some reason will make loud static sounds so make sure to turn your volume down a little bit) (Update: I think it's fixed now, I haven't ran into loud sounds
 with Joseph or boss spawns)
 
