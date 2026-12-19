@@ -12,6 +12,10 @@ You can find the dinput in the install folder.
 The source folder contains all the other files regarding the mod that the ai generated.
 
 ## Warnings
+
+TESTED ON STEAM BUILD  2708258 AND WINDOWS 64 BIT WITH EVERY DLC INSTALLED AND OWNED.
+Epic games or GOG is untested and some dlc specific options may not work.
+
 WARNING (Some mod elements in this mod for some reason will make loud static sounds so make sure to turn your volume down a little bit) (Update: I think it's fixed now, I haven't ran into loud sounds
 with Joseph or boss spawns)
 
