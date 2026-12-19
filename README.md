@@ -1,7 +1,8 @@
 # Haunted-Directory
 Haunted Directory is a Evil Within Mod Menu with features like bringing the removed survival knife back and spawning enemies  and some bosses and joseph anywhere ingame.
 
-WARNING (Some mod elements in this mod for some reason will make loud static sounds so make sure to turn your volume down a little bit)
+WARNING (Some mod elements in this mod for some reason will make loud static sounds so make sure to turn your volume down a little bit) (Update: I think it's fixed now, I haven't ran into loud sounds
+with Joseph or boss spawns)
 
 The Mod menu is also very buggy and can cause game crashes and just incase keep save backups but it should be fine since there isn't any save editing features of the menu.
 
@@ -56,3 +57,78 @@ The tools are console commands already ingame in button form for convience.
 I haven't tested activating these without console so it may only work with console enabled.
 
 <img width="1920" height="1080" alt="2095D5~1" src="https://github.com/user-attachments/assets/6a2636dc-4017-4129-9fc3-b79e0639ca11" />
+
+## Joseph Menu
+This allows spawning of the Joseph companion. Which works like him in chapter 5 and 6 (Though he is cross eyed for some reason)
+
+Hotkeyes allow you to change some controls.
+
+Group size allows spawning multiple at once and Raise limit allows up to 32 Joseph's instead of default 8.
+
+Auto draw makes it so joseph spawns with weapons and Protect Joseph allows him not to be damaged (Not sure if does anything)
+
+Follow only makes him follow and not attack haunted.
+
+Auto pistol allows him to auto target enemies with his pistol, Best if kept on.
+
+Wider axe search makes axe Joseph target enemies from farther, though its experimental and hasn't be tested.
+
+Enemies can target joseph currently does not work.
+
+Spawn Pistol - Joseph in chapter 5 equipped with his gun.
+
+Spawn Axe - Joseph in chapter 6 with his axe.
+
+Spawn Native - Unarmed Joseph that just follows you.
+
+Request Follow - Requests him to follow you.
+
+Reset AI + follow - Resets his ai and gives follow request command (Use if he is not moving or being weird) (Default Hotkey is F8)
+
+Delete all mod Joseph's, delete all Josephs, though its best to restart the game if you are switching chapters to spawn more.
+
+End mod session - Deletes spawned Joseph's, stops pack lookups and disable spawning until restart. Though some features like survival knife work still.
+
+<img width="1920" height="1080" alt="20FD4A~1" src="https://github.com/user-attachments/assets/536ab2bd-76c3-4ab5-b779-6fc536f30c85" />
+
+<img width="1920" height="1080" alt="202612~1" src="https://github.com/user-attachments/assets/9a0f121e-b623-4ef6-ab21-944c2b4a4910" />
+
+## Boss Spawn Menu
+
+Allows spawning of specific non scripted bosses. 
+
+### Known problems
+
+Working models but missing textures.
+
+Quell being weird after death.
+
+Neun standing still and not doing anything.
+
+### Features
+
+Preload boss sounds should stay on otherwise their sounds may be loud static.
+
+Repeat focus is for Joseph targeting bosses, which currently doesn't work.
+
+Boss materials is an attempt to fix bosses missing their textures if you aren't in their chapter (still broken). Their models work fine though.
+
+Spawn Twins spawn both Zehn and Neun
+
+Stop focus/ cancel pair does two things. Cancels Joseph repeat focus and cancels the spawn request for twins.
+
+Check assets make sure bosses assets work before spawn.
+
+Spawn one, Spawns the boss
+
+Target with Joseph's does not work currently.
+
+<img width="1920" height="1080" alt="20D8F7~1" src="https://github.com/user-attachments/assets/ddcec8c1-aa83-42de-8c3a-dde018b2c924" />
+
+## Encounter Lab (Nothing works don't use yet.)
+
+Should allow use of some special encounter weapons found in files (Like the turret in chapter 12 and 15 but it does not work)
+
+<img width="1920" height="1080" alt="2045D5~1" src="https://github.com/user-attachments/assets/585b859a-dd06-4484-95fd-87570f965c5d" />
+
+## Let me know any features you'd want or any bugs.
