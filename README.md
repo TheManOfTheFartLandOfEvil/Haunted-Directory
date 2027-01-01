@@ -33,6 +33,14 @@ but their AI and weapons are loaded fine. Probing checks if the haunted will spa
 
 <img width="1920" height="1080" alt="20B735~1" src="https://github.com/user-attachments/assets/f96605c4-61d3-4550-a3e5-afd0f606a892" />
 
+## (NEW) Inventory
+Allows adding of ammo amounts for each weapon.
+Allows adding of the Fighting Chance Pack Double Barrel Shotgun (Experimental option to give it every chapter.)
+(Untested without DLC) Allows adding of Fighting Chance Pack Exclusive crossbow bolts (Incendiary and Poison Bolts)
+
+<img width="1920" height="1080" alt="201715~1" src="https://github.com/user-attachments/assets/1dec5fb5-2877-4c4e-b913-84ef1834fe77" />
+
+
 ## Knife Lab
 This allows you to bring the removed survival knife back. The model loads and attack works fine and it acts like the fists.
 
