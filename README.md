@@ -36,6 +36,7 @@ but their AI and weapons are loaded fine. Probing checks if the haunted will spa
 ## (NEW) Inventory
 Allows adding of ammo amounts for each weapon.
 Allows adding of the Fighting Chance Pack Double Barrel Shotgun (Experimental option to give it every chapter.)
+
 (Untested without DLC) Allows adding of Fighting Chance Pack Exclusive crossbow bolts (Incendiary and Poison Bolts)
 
 <img width="1920" height="1080" alt="201715~1" src="https://github.com/user-attachments/assets/1dec5fb5-2877-4c4e-b913-84ef1834fe77" />
