@@ -7,11 +7,7 @@ Haunted Directory is a Evil Within Mod Menu with features like bringing the remo
 
 ## Install Instructions
 
-Just add the "dinput8.dll" file in your evil within game folder. 
-
-You can find the dinput in the install folder.
-
-The source folder contains all the other files regarding the mod that the ai generated.
+To install extract zip and put (winmm.dll) and the scripts folder in your evil within directory.
 
 ## Warnings
 
